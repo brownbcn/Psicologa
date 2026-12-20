@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yaiza Olmo Psicóloga</title>
+<meta name="claude:search" content="Web personal de una psicóloga general sanitaria con consulta presencial y online: portada con foto de una consulta en una tarjeta redondeada, presentación con retrato, temas que trata en etiquetas, cómo trabaja, tarifas y formulario de contacto. Diseño moderno y minimalista en blanco roto, arena y verde oliva claro, con menú flotante y paneles redondeados. Página de consulta de psicología o terapia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#faf7f2;
+--ink:#2f2c29;
+--soft:#77706a;
+--olive:#eceedf;
+--sand:#f1eae0;
+--green:#5f6647;
+--line:#e2dbd1;
+--r:28px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.04;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(44px,6.4vw,84px)}
+h2{font-size:clamp(36px,4.6vw,60px)}
+h3{font-size:22px;font-weight:500;margin:0;letter-spacing:-.01em}
+em{font-style:italic;color:var(--green)}
+p{margin:0 0 1em;max-width:56ch}
+a{color:inherit}
+.band{padding-block:clamp(72px,10vw,136px);padding-inline:max(6vw,16px)}
+.panel{margin-inline:clamp(8px,1.4vw,20px);border-radius:var(--r)}
+.wrap{max-width:1160px;margin:0 auto}
+.soft{color:var(--soft)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:18px}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:#fff;font:600 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .25s,transform .25s}
+.btn::after{content:"→";transition:transform .25s}
+.btn:hover{background:var(--green)}
+.btn:hover::after{transform:translateX(4px)}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.light:hover{background:var(--olive)}
+:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.creds{list-style:none;margin:28px 0 0;padding:20px 24px;background:#fff;border-radius:20px;display:grid;gap:12px;width:fit-content;min-width:min(100%,280px);max-width:56ch;font-size:15px}
+.creds li{display:flex;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.creds li:last-child{border:0;padding:0}
+.creds span{color:var(--soft)}
+.creds b{font-weight:600}
+
+/* menú flotante */
+header{position:sticky;top:0;z-index:5;padding:12px calc(clamp(8px,1.4vw,20px) + 12px) 0;transition:transform .45s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+header.hide{transform:translateY(-130%)}
+header .wrap{max-width:none;position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,nav,#menuBtn{pointer-events:auto;background:rgba(255,255,255,.38);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.5);box-shadow:0 6px 24px rgba(60,50,40,.08)}
+.logo{display:flex;align-items:center;gap:6px;height:52px;padding:0 24px;border-radius:999px;font:500 22px Newsreader,Georgia,serif;text-decoration:none;line-height:1;overflow:hidden;white-space:nowrap}
+.logo small{font:inherit;font-style:italic;color:var(--green);white-space:nowrap;animation:slide .9s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.logo small{animation:none}header{transition:none}}
+nav{display:flex;align-items:center;gap:2px;height:52px;padding:0 6px;border-radius:999px}
+nav a{text-decoration:none;font-size:15px;font-weight:700;padding:9px 16px;border-radius:999px;transition:background .25s,color .25s;color:var(--ink)}
+nav a:hover{background:rgba(236,238,223,.85)}
+#menuBtn{display:none}
+@media(max-width:860px){
+  header{padding:12px 20px 0}
+  .logo{font-size:20px;padding:0 20px}
+  #menuBtn{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;cursor:pointer;padding:0;color:var(--ink)}
+  #menuBtn i{display:block;width:20px;height:1.8px;background:currentColor;border-radius:2px;position:relative;transition:background .2s}
+  #menuBtn i::before,#menuBtn i::after{content:"";position:absolute;left:0;width:20px;height:1.8px;background:currentColor;border-radius:2px;transition:transform .3s}
+  #menuBtn i::before{top:-6px}#menuBtn i::after{top:6px}
+  header.open #menuBtn i{background:transparent}
+  header.open #menuBtn i::before{transform:translateY(6px) rotate(45deg)}
+  header.open #menuBtn i::after{transform:translateY(-6px) rotate(-45deg)}
+  nav{position:absolute;top:calc(100% + 10px);left:0;width:var(--lw,220px);height:auto;flex-direction:column;align-items:stretch;gap:2px;padding:8px;border-radius:24px;backdrop-filter:blur(22px) saturate(1.2);-webkit-backdrop-filter:blur(22px);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.97);transform-origin:top left;transition:opacity .25s,transform .25s,visibility 0s .25s}
+  header.open nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+  nav a{padding:13px 18px;font-size:16px;border-radius:16px}
+}
+
+/* portada */
+.hero{margin:-64px clamp(8px,1.4vw,20px) 0;border-radius:29px;min-height:100svh;display:flex;align-items:flex-end;padding:120px clamp(16px,3vw,40px) clamp(16px,3vw,40px);
+  background:linear-gradient(0deg,rgba(40,36,30,.25),rgba(40,36,30,0) 50%),url(img/portada.jpg) center/cover no-repeat,var(--sand);background-attachment:scroll,fixed,scroll;position:relative;overflow:hidden}
+@media(hover:none),(max-width:820px){.hero{background-attachment:scroll}}
+.hero .card{background:rgba(250,247,242,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:24px;padding:clamp(28px,3.6vw,52px) clamp(26px,3.4vw,48px);width:fit-content;max-width:100%}
+.hero h1{font-size:clamp(34px,3.9vw,54px);margin-bottom:.5em}
+.hero h1 span{display:block;white-space:nowrap}
+@media(max-width:380px){.hero h1 span{white-space:normal}}
+.hero p{font-size:19px;color:#5a544e}
+.ctas{display:flex;gap:14px 24px;flex-wrap:wrap;align-items:center;margin-top:28px}
+.link{font-weight:600;text-decoration:none;border-bottom:1.5px solid currentColor;padding:10px 0 2px}
+@media(max-width:700px){.hero{padding-top:110px}}
+
+/* sobre mí */
+.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,7vw,112px);align-items:center}
+.portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:var(--r);display:block}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:440px}}
+
+/* servicios */
+.chips{list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:12px}
+.chips li{font:400 clamp(22px,2.4vw,30px)/1 Newsreader,Georgia,serif;padding:16px 26px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,.05);transition:background .25s,color .25s,transform .25s;cursor:default}
+.chips li:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:40px}
+.svc div{background:rgba(255,255,255,.6);border-radius:20px;padding:26px 28px}
+.svc p{margin:8px 0 0;font-size:16px}
+@media(max-width:720px){.svc{grid-template-columns:minmax(0,1fr)}}
+
+/* cómo trabajo */
+.how .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,7vw,112px);align-items:start}
+.how .head{position:sticky;top:110px}
+.how .item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.how .item:last-child{border-bottom:1px solid var(--line)}
+.how .dot{width:44px;height:44px;border-radius:50%;background:var(--olive);display:grid;place-items:center;color:var(--green)}
+.how .dot svg{width:20px;height:20px}
+.how .item p{margin:6px 0 0;font-size:16px}
+@media(max-width:820px){.how .wrap{grid-template-columns:minmax(0,1fr)}.how .head{position:static}}
+
+/* tarifas */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:36px}
+.price{background:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:4px;transition:transform .25s}
+.price:hover{transform:translateY(-3px)}
+.price b{font:400 52px/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:10px 0 2px}
+.price span{font-size:15px;color:var(--soft)}
+.price.hl{background:var(--green);color:#fff}
+.price.hl span{color:#dfe3cf}
+
+/* contacto */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:start}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.cinfo{display:grid;gap:10px;margin-top:28px}
+.cinfo a{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;background:#fff;border-radius:16px;padding:16px 20px;font-weight:600;font-size:15px;transition:background .2s;overflow-wrap:anywhere}
+.cinfo a small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.cinfo a::after{content:"↗";color:var(--green);font-size:18px}
+.cinfo a:hover{background:var(--olive)}
+form{display:grid;gap:18px;background:#fff;border-radius:var(--r);padding:clamp(22px,3vw,40px);box-shadow:0 20px 50px rgba(60,50,40,.07)}
+label{font-weight:600;font-size:14px;display:grid;gap:8px}
+input,textarea,select{font:16px Manrope,sans-serif;padding:13px 16px;border-radius:14px;border:1px solid transparent;background:var(--bg);color:var(--ink);min-height:52px;width:100%;transition:border-color .2s,background .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--green);background:#fff;outline:none}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.chk input{width:20px;min-height:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--green)}
+form .btn{justify-self:start}
+#ok{display:none;background:var(--olive);padding:14px 16px;border-radius:14px;font-size:15px}
+
+footer{padding:28px max(6vw,16px) 36px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;gap:8px 28px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Yaiza Olmo<small>Psicóloga</small></a>
+    <button id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
+    <nav id="menu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#como-trabajo">Cómo trabajo</a>
+      <a href="#tarifas">Tarifas</a>
+      <a class="cta" href="#contacto">Pide cita</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="card">
+    <h1><span>Terapia presencial</span><span>y online</span></h1>
+    <p>Soy Yaiza Olmo, psicóloga general sanitaria.</p>
+    <div class="ctas">
+      <a class="btn" href="#contacto">Pide cita</a>
+      <a class="link" href="#sobre-mi">Conóceme</a>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="sobre-mi">
+  <div class="wrap">
+    <img class="portrait" src="img/foto.jpg" alt="Yaiza Olmo en su consulta" width="895" height="897">
+    <div>
+      <span class="kicker">Sobre mí</span>
+      <h2>Hola, soy <em>Yaiza</em></h2>
+      <p>Soy psicóloga general sanitaria, graduada en Psicología y con el Máster en Psicología General Sanitaria. Atiendo en Valencia, en IVASAM Salud Mental; en Castellón, en el Centro Médico Almenara; y online.</p>
+      <p>En consulta me importa que te sientas a gusto desde el primer día. Hablamos de lo que te preocupa, buscamos de dónde viene y trabajamos en cosas concretas que puedas aplicar en tu día a día.</p>
+      <ul class="creds">
+        <li><span>Nº de colegiada</span><b>CV-*****</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="servicios" style="background:var(--olive)">
+  <div class="wrap">
+    <span class="kicker">Servicios</span>
+    <h2>¿Con qué te puedo ayudar?</h2>
+    <ul class="chips" id="chips"></ul>
+    <div class="svc">
+      <div>
+        <h3>Terapia individual para adultos</h3>
+        <p class="soft">Sesiones de 50 minutos. Si lo que te pasa no aparece arriba, escríbeme igualmente.</p>
+      </div>
+      <div>
+        <h3>Presencial u online</h3>
+        <p class="soft">En Valencia, en Castellón o por videollamada desde donde estés.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="como-trabajo">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Cómo trabajo</span>
+      <h2>Paso a paso, a tu ritmo</h2>
+    </div>
+    <div id="how"></div>
+  </div>
+</section>
+
+<section class="band panel" id="tarifas" style="background:var(--sand)">
+  <div class="wrap">
+    <span class="kicker">Tarifas</span>
+    <h2>Claras desde el principio</h2>
+    <div class="prices" id="prices"></div>
+    <p class="soft" style="font-size:14px;margin-top:18px">Precios de ejemplo, pendientes de confirmar.</p>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Contacto</span>
+      <h2>Escríbeme</h2>
+      <p class="soft">Te contesto en uno o dos días para buscar un hueco para la primera llamada.</p>
+      <div class="cinfo">
+        <a href="mailto:yaizaolmopsicologa@gmail.com"><span><small>Correo</small>yaizaolmopsicologa@gmail.com</span></a>
+        <a href="https://www.instagram.com/yaizaolmopsicologa/"><span><small>Instagram</small>@yaizaolmopsicologa</span></a>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div class="row2">
+        <label>Nombre<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+        <label>Correo o teléfono<input id="f-contacto" name="contacto" required></label>
+      </div>
+      <label>Dónde prefieres la sesión
+        <select id="f-modalidad" name="modalidad"><option>Valencia</option><option>Castellón</option><option>Online</option><option>Aún no lo sé</option></select>
+      </label>
+      <label>Mensaje (opcional)<textarea id="f-mensaje" name="mensaje"></textarea></label>
+      <label class="chk"><input type="checkbox" id="f-privacidad" required> Acepto la política de privacidad.</label>
+      <button class="btn" type="submit">Enviar</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Yaiza Olmo Verdeguer · Psicóloga General Sanitaria</span>
+    <span>Aviso legal · Privacidad · Cookies</span>
+  </div>
+</footer>
+
+<script>
+{
+const topics=['Ansiedad','Estrés','Estado de ánimo','Autoestima','Relaciones','Duelo','Cambios vitales','Agotamiento laboral'];
+document.getElementById('chips').innerHTML=topics.map(t=>`<li>${t}</li>`).join('');
+
+const ic={
+  phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  path:'<path d="M4 18c4 0 4-12 8-12s4 12 8 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  lock:'<rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+};
+const how=[
+  ['phone','Primero, una llamada','Quince minutos, gratis. Me cuentas un poco qué te pasa y vemos si encajamos.'],
+  ['chat','Las primeras sesiones','Sirven para entender bien lo que te ocurre y acordar qué quieres conseguir.'],
+  ['path','Después','Solemos vernos una vez por semana al principio y espaciamos las sesiones cuando lo necesites menos.'],
+  ['lock','Siempre','Todo lo que hablemos es confidencial, protegido por el secreto profesional.']
+];
+document.getElementById('how').innerHTML=how.map(([k,t,d])=>`<div class="item"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></span><div><h3>${t}</h3><p class="soft">${d}</p></div></div>`).join('');
+
+const prices=[['Presencial','60 €','50 minutos · Valencia o Castellón',''],['Online','55 €','50 minutos · videollamada',''],['Primera llamada','Gratis','15 minutos para conocernos','hl']];
+document.getElementById('prices').innerHTML=prices.map(([t,p,d,c])=>`<div class="price ${c}"><span>${t}</span><b>${p}</b><span>${d}</span></div>`).join('');
+
+const hd=document.querySelector("header");let lastY=scrollY;
+addEventListener("scroll",()=>{const y=scrollY;hd.classList.toggle("hide",y>lastY&&y>120);lastY=y},{passive:true});
+hd.addEventListener("focusin",()=>hd.classList.remove("hide"));
+const mb=document.getElementById("menuBtn"),lg=document.querySelector(".logo");
+const fitMenu=()=>hd.style.setProperty("--lw",lg.offsetWidth+"px");
+const roMenu=new ResizeObserver(fitMenu);roMenu.observe(lg);
+const setMenu=o=>{hd.classList.toggle("open",o);mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú")};
+mb.addEventListener("click",()=>setMenu(!hd.classList.contains("open")));
+document.querySelectorAll("#menu a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+addEventListener("click",e=>{if(!hd.contains(e.target))setMenu(false)});
+addEventListener("scroll",()=>{if(hd.classList.contains("hide"))setMenu(false)},{passive:true});
+
+const form=document.getElementById('form'),ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return}
+  ok.textContent='Esto es un borrador: el formulario aún no envía mensajes. Cuando la web esté publicada, llegará directamente a su correo.';
+  ok.style.display='block';
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
